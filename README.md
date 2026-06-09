@@ -25,6 +25,16 @@ O PAC é uma aplicação ERP completa para pequenas empresas brasileiras. Cobre 
 
 ---
 
+## Telas
+![Menu principal](docs/VirtualBox_FreeDOS%201.4_PAC_menu_principal.png)
+
+![Cadastro de Produtos](docs/VirtualBox_FreeDOS%201.4_PAC_cadastro_produtos.png)
+
+![Relatórios](docs/VirtualBox_FreeDOS%201.4_PAC_Menu_relatorios.png)
+
+---
+
+
 ## Arquitetura
 
 A aplicação é escrita integralmente em **CA-Clipper 5.x** (dialeto xBase). Os dados são persistidos em arquivos **dBase III `.DBF`**, indexados com arquivos **`.NTX`**. Não há camada de rede ou servidor central; a aplicação roda localmente contra os arquivos no diretório de trabalho.

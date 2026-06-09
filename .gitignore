@@ -1,0 +1,25 @@
+# dBase/Clipper data files — auto-created by PAC.PRG on first run
+*.dbf
+*.DBF
+
+# Index files — auto-created by PAC.PRG on first run
+*.ntx
+*.NTX
+
+# Memo fields (associated with DBF files)
+*.dbt
+*.DBT
+
+# Clipper compiled output
+*.exe
+*.EXE
+*.obj
+*.OBJ
+
+# Temporary index files created by CONVERT.PRG and PCRELPRO.PRG
+INDPRO.ntx
+indtemp1.ntx
+
+# Report output files
+upprodes
+upprodco
